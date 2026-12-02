@@ -4,6 +4,12 @@ import pandas as pd
 import streamlit as st
 import plotly.express as px
 
+import sys
+from pathlib import Path
+
+# Add the repository root to Python's import path for Streamlit Cloud.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
 from ai.document_qa import (
     extract_pdf_text,
     create_chunks,
