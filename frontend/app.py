@@ -108,7 +108,7 @@ st.sidebar.caption("Prototype v1.1")
 def get_financial_analysis():
     response = requests.get(
         f"{API_URL}/financial-analysis",
-        timeout=10
+        timeout=30
     )
 
     response.raise_for_status()
